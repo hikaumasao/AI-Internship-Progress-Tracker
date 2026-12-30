@@ -1,0 +1,19 @@
+
+========================================
+       OVERALL INTERNSHIP REPORT
+========================================
+
+Total Students       : 10
+Total Tasks          : 8
+Total Submissions    : 30
+
+Completed Tasks      : 16
+In Progress Tasks    : 8
+Not Started Tasks    : 6
+
+Average Completion  : 53.33%
+Average Score       : 87.69%
+
+Report Generated: 2026-12-30 11:43:29
+
+========================================

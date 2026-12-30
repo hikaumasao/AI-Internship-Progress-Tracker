@@ -1,0 +1,9 @@
+task_id,task_name,domain,difficulty,estimated_hours
+AI-SS-001,AI Registration Assistant,Student Support,Beginner,3
+AI-SS-002,Recommendation Engine,Student Support,Intermediate,5
+AI-SS-003,Project Topic Recommender,Student Support,Beginner,4
+AI-SS-004,Resume Reviewer,Student Support,Intermediate,6
+AI-SS-005,Career Guidance Assistant,Student Support,Advanced,7
+AI-SS-006,Certificate Verification,Student Support,Beginner,2
+AI-SS-007,Eligibility Checker,Student Support,Intermediate,5
+AI-SS-008,Query Assistant,Student Support,Advanced,6

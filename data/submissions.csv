@@ -1,0 +1,31 @@
+student_id,task_id,status,score,submission_date
+S001,AI-SS-001,Completed,85,2026-12-05
+S001,AI-SS-002,Completed,90,2026-12-10
+S001,AI-SS-003,In Progress,, 
+S002,AI-SS-001,Completed,78,2026-12-06
+S002,AI-SS-002,In Progress,,
+S002,AI-SS-003,Not Started,,
+S003,AI-SS-001,Completed,95,2026-12-07
+S003,AI-SS-002,Completed,88,2026-12-12
+S003,AI-SS-003,Completed,92,2026-12-15
+S004,AI-SS-001,Not Started,,
+S004,AI-SS-002,In Progress,,
+S004,AI-SS-003,Not Started,,
+S005,AI-SS-001,Completed,80,2026-12-09
+S005,AI-SS-002,In Progress,,
+S005,AI-SS-003,Completed,75,2026-12-16
+S006,AI-SS-001,Completed,89,2026-12-08
+S006,AI-SS-002,Completed,91,2026-12-14
+S006,AI-SS-003,In Progress,,
+S007,AI-SS-001,In Progress,,
+S007,AI-SS-002,Not Started,,
+S007,AI-SS-003,Not Started,,
+S008,AI-SS-001,Completed,96,2026-12-09
+S008,AI-SS-002,Completed,94,2026-12-13
+S008,AI-SS-003,Completed,97,2026-12-18
+S009,AI-SS-001,Completed,82,2026-12-11
+S009,AI-SS-002,Not Started,,
+S009,AI-SS-003,In Progress,,
+S010,AI-SS-001,Completed,87,2026-12-12
+S010,AI-SS-002,Completed,84,2026-12-17
+S010,AI-SS-003,In Progress,,
