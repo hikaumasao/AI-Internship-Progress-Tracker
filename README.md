@@ -34,6 +34,18 @@ It helps track task completion, calculate student performance, identify students
 6. **Interactive Dashboard** – Presents internship statistics and visualizations.
 7. **Report Generation** – Allows users to download individual student reports and overall internship reports.
 
+## Dashboard Preview
+
+The application includes an interactive Streamlit dashboard with five sections:
+
+- Dashboard Overview
+- Student Progress
+- Milestone Achievement
+- At-Risk Students
+- Analytics & Reports
+
+Screenshots of the dashboard are available in the `screenshots/` folder.
+
 ## Project Structure
 
 ```text
@@ -54,6 +66,14 @@ AI_INTERNSHIP_PROGRESS_TRACKER/
 │   └── milestone_tracker.py
 │
 ├── reports/
+│
+├── screenshots/
+│   ├── dashboard_overview.png
+│   ├── student_progress.png
+│   ├── milestone_achievement.png
+│   ├── at_risk_students.png
+│   └── analytics_reports.png
+│
 ├── main.py
 ├── dashboard.py
 ├── requirements.txt
@@ -65,13 +85,13 @@ AI_INTERNSHIP_PROGRESS_TRACKER/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/hikaumasao/AI-Internship-Progress-Tracker.git
 ```
 
 ### 2. Navigate to the project folder
 
 ```bash
-cd AI_INTERNSHIP_PROGRESS_TRACKER
+cd AI-INTERNSHIP-PROGRESS-TRACKER
 ```
 
 ### 3. Create a virtual environment
